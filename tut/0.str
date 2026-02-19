@@ -1,0 +1,4 @@
+// 9000_mt(1)
+// $: s("[bd <hh oh>]*2").bank("tr909").dec(0.4);
+sound("casio");
+// $: s("[mt <hh oh>]*2").bank("tr9009").dec(0.4);
